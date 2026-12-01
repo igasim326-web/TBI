@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10243a">
+  <meta name="description" content="TBI Academy — clinical learning resources for traumatic brain injury care.">
+  <title>TBI Academy | ICU Academic Committee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="TBI Academy home">
+        <span class="brand-mark">TBI</span><span class="brand-copy"><b>TBI Academy</b><small>ICU Academic Committee</small></span>
+      </a>
+      <div class="side-label">LEARNING SPACE</div>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#overview"><span>⌂</span> Overview</a>
+        <a class="nav-link" href="#modules"><span>▤</span> Learning modules</a>
+        <a class="nav-link" href="#tools"><span>⊞</span> Clinical tools</a>
+        <a class="nav-link" href="#simulation"><span>◉</span> Case simulation</a>
+        <a class="nav-link" href="#audit"><span>▥</span> Clinical audit</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="committee-mark">ICU</div>
+        <p><b>Academic Committee</b><br><small>Omdurman Military Hospital</small></p>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+        <div><span class="eyebrow">CLINICAL EDUCATION PLATFORM</span><h1>Traumatic Brain Injury</h1></div>
+        <div class="top-actions"><span class="status-dot"></span><span>Learning portal</span></div>
+      </header>
+      <section class="hero" id="overview">
+        <div class="hero-copy">
+          <span class="hero-kicker">TBI ACADEMY</span>
+          <h2>Knowledge that supports<br><em>better clinical decisions.</em></h2>
+          <p>A structured learning space for understanding, assessing and managing patients with traumatic brain injury.</p>
+          <a class="primary-btn" href="#modules">Explore learning modules <span>→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="brain-symbol">✳</div><span class="art-label">ASSESS · STABILISE · REASSESS</span></div>
+      </section>
+      <section class="stats-grid" aria-label="Academy overview">
+        <article class="stat-card"><span class="stat-icon">▤</span><div><strong>06</strong><small>Learning pathways</small></div></article>
+        <article class="stat-card"><span class="stat-icon">⊞</span><div><strong>04</strong><small>Clinical tools</small></div></article>
+        <article class="stat-card"><span class="stat-icon">◉</span><div><strong>01</strong><small>Case simulation</small></div></article>
+        <article class="stat-card"><span class="stat-icon">◎</span><div><strong>01</strong><small>Audit workspace</small></div></article>
+      </section>
+      <section class="section" id="modules">
+        <div class="section-heading"><div><span class="eyebrow">BUILD YOUR KNOWLEDGE</span><h2>Learning modules</h2></div><span class="section-note">Core TBI curriculum</span></div>
+        <div class="module-grid">
+          <a class="module-card" href="#module-assessment"><span class="module-number">01</span><span class="module-icon">◈</span><h3>Initial assessment</h3><p>Primary survey, immediate threats and structured reassessment.</p><span class="card-link">Open module →</span></a>
+          <a class="module-card" href="#module-gcs"><span class="module-number">02</span><span class="module-icon">◎</span><h3>Neurological assessment</h3><p>Glasgow Coma Scale, pupils and neurological observations.</p><span class="card-link">Open module →</span></a>
+          <a class="module-card" href="#module-imaging"><span class="module-number">03</span><span class="module-icon">▧</span><h3>Neuroimaging</h3><p>Introduction to CT head findings and escalation priorities.</p><span class="card-link">Open module →</span></a>
+          <a class="module-card" href="#module-management"><span class="module-number">04</span><span class="module-icon">✚</span><h3>Early management</h3><p>Airway, oxygenation, circulation and prevention of secondary injury.</p><span class="card-link">Open module →</span></a>
+          <a class="module-card" href="#module-icu"><span class="module-number">05</span><span class="module-icon">⌁</span><h3>Critical care</h3><p>Ongoing monitoring, complications and multidisciplinary care.</p><span class="card-link">Open module →</span></a>
+          <a class="module-card" href="#module-rehab"><span class="module-number">06</span><span class="module-icon">↗</span><h3>Recovery & rehabilitation</h3><p>Continuity of care, functional recovery and family support.</p><span class="card-link">Open module →</span></a>
+        </div>
+      </section>
+      <section class="section tools-section" id="tools">
+        <div class="section-heading"><div><span class="eyebrow">POINT-OF-CARE SUPPORT</span><h2>Clinical tools</h2></div><span class="section-note">Educational use only</span></div>
+        <div class="tool-grid">
+          <article class="tool-card" id="module-gcs"><div class="tool-head"><span class="tool-icon">◎</span><span class="tool-tag">CALCULATOR</span></div><h3>Glasgow Coma Scale</h3><p>Select the best observed response in each category.</p>
+            <label for="eye">Eye opening (E)</label><select id="eye"><option value="4">4 — Spontaneous</option><option value="3">3 — To sound</option><option value="2">2 — To pressure</option><option value="1">1 — None</option></select>
+            <label for="verbal">Verbal response (V)</label><select id="verbal"><option value="5">5 — Oriented</option><option value="4">4 — Confused</option><option value="3">3 — Words</option><option value="2">2 — Sounds</option><option value="1">1 — None</option><option value="0">Not testable</option></select>
+            <label for="motor">Motor response (M)</label><select id="motor"><option value="6">6 — Obeys commands</option><option value="5">5 — Localising</option><option value="4">4 — Normal flexion</option><option value="3">3 — Abnormal flexion</option><option value="2">2 — Extension</option><option value="1">1 — None</option><option value="0">Not testable</option></select>
+            <button class="primary-btn full-btn" id="calculateGcs">Calculate GCS</button><div class="result-box" id="gcsResult" aria-live="polite">Total score will appear here.</div>
+            <small class="disclaimer">Record component scores and any not-testable components. Follow local clinical protocols.</small>
+          </article>
+          <article class="tool-card" id="module-assessment"><div class="tool-head"><span class="tool-icon">☑</span><span class="tool-tag">CHECKLIST</span></div><h3>ABCDE assessment</h3><p>Use as a learning prompt alongside local protocols.</p>
+            <div class="check-list"><label><input type="checkbox"> <span><b>A — Airway</b><small>Assess patency and protect cervical spine.</small></span></label><label><input type="checkbox"> <span><b>B — Breathing</b><small>Assess respiratory effort and oxygenation.</small></span></label><label><input type="checkbox"> <span><b>C — Circulation</b><small>Assess perfusion and control haemorrhage.</small></span></label><label><input type="checkbox"> <span><b>D — Disability</b><small>Assess GCS, pupils and limb movement.</small></span></label><label><input type="checkbox"> <span><b>E — Exposure</b><small>Look for injuries and prevent hypothermia.</small></span></label></div>
+          </article>
+          <article class="tool-card" id="module-imaging"><div class="tool-head"><span class="tool-icon">▧</span><span class="tool-tag">REFERENCE</span></div><h3>CT head review prompts</h3><p>A structured set of prompts for supervised image review.</p><ul class="prompt-list"><li>Is there an extra-axial collection?</li><li>Is there evidence of intracranial haemorrhage?</li><li>Is there midline shift or mass effect?</li><li>Are the ventricles or basal cisterns compressed?</li><li>Are skull fractures visible?</li></ul><div class="notice">Imaging must be interpreted by appropriately qualified clinicians. This checklist is not a diagnostic tool.</div></article>
+        </div>
+      </section>
+      <section class="section split-section" id="simulation">
+        <div class="simulation-card"><span class="eyebrow">APPLY YOUR KNOWLEDGE</span><h2>Clinical case simulation</h2><p>Work through a structured scenario, identify priorities and reflect on escalation decisions.</p><button class="outline-btn" id="caseButton">Start sample case <span>→</span></button><div class="case-panel" id="casePanel" hidden><b>Scenario</b><p>An adult patient is brought to the emergency department following a road traffic collision. The patient is drowsy and has a suspected head injury.</p><p><b>First task:</b> What should happen first?</p><div class="case-options"><button data-answer="wrong">Arrange CT before assessment</button><button data-answer="right">Begin a structured primary survey and address immediate threats</button><button data-answer="wrong">Wait for a full history</button></div><p class="case-feedback" id="caseFeedback" aria-live="polite"></p></div></div>
+        <div class="action-card" id="audit"><span class="eyebrow">QUALITY IMPROVEMENT</span><h2>Clinical audit workspace</h2><p>Use this area to plan local audit cycles and document improvement actions.</p><div class="audit-row"><span>01</span><div><b>Define the standard</b><small>Choose a measurable care standard.</small></div></div><div class="audit-row"><span>02</span><div><b>Collect baseline data</b><small>Use an approved data collection tool.</small></div></div><div class="audit-row"><span>03</span><div><b>Implement change</b><small>Agree actions and responsible persons.</small></div></div><div class="audit-row"><span>04</span><div><b>Re-audit</b><small>Measure progress and sustain improvement.</small></div></div></div>
+      </section>
+      <section class="section reading-section" id="module-management"><div><span class="eyebrow">IMPORTANT NOTE</span><h2>Clinical learning, grounded in safe practice.</h2><p>This academy is an educational resource. It does not replace clinical judgement, specialist consultation, institutional protocols or current evidence-based guidelines. In an emergency, follow local escalation pathways.</p></div><div class="reading-mark">TBI<br><span>ACADEMY</span></div></section>
+      <footer><span>© <span id="year"></span> TBI Academy</span><span>ICU Academic Committee · Omdurman Military Hospital</span></footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
